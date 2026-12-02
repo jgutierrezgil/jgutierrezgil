@@ -24,14 +24,14 @@ Rust and Zig, and practicing through hands-on labs and coding challenges.
 
 | Project | Description | Stack |
 |---|---|---|
-| [MediaBridge](https://github.com/jgutierrezgil/MediaBridge) | Media player that enables streaming of multimedia files | (tu stack) |
+| [MediaBridge](https://github.com/jgutierrezgil/MediaBridge) | Media player that enables streaming of multimedia files | JAVA |
 | [project-2](https://github.com/jgutierrezgil/project-2) | One line: what it does and why it matters | Rust |
 | [project-3](https://github.com/jgutierrezgil/project-3) | One line: what it does and why it matters | Go |
 
 ## Writeups & Articles
 
-- [Title of writeup 1](https://jgutierrezgil.dev/blog)
-- [Title of writeup 2](https://jgutierrezgil.dev/blog)
+- [The Utility of Python in Cybersecurity]([https://jgutierrezgil.dev/blog](https://dev.to/jgutierrezgil/the-utility-of-python-in-cybersecurity-3hlc))
+- [Understanding the Singleton Pattern in Android Development: A Room Database Case Study]([https://jgutierrezgil.dev/blog](https://dev.to/jgutierrezgil/understanding-the-singleton-pattern-in-android-development-a-room-database-case-study-2foi))
 
 ---
 
